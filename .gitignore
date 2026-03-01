@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editör dizinleri ve dosyaları
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Veritabanı ve Gizli Bilgiler
+api/db.php
+.env
+.env.*
+!api/db.php.example
+
+# Arşiv Dosyaları
+*.zip
+*.rar
+*.7z
+
+# SQL Yedekleri (Veri sızıntısını önlemek için genelde ignorlanır)
+*.sql
