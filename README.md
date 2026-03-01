@@ -1,50 +1,41 @@
-# Halil Peynircilik - Web Sitesi Kurulum Kılavuzu
+# 🧀 Halil Peynircilik - Dijital Peynir Ansiklopedisi
 
-Bu proje, React (Frontend) ve PHP (Backend) kullanılarak geliştirilmiş bir web uygulamasıdır.
+Halil Peynircilik için geliştirilmiş, dünya ve Türkiye peynirlerini kapsayan yüksek sadakatli (high-fidelity), modern tasarımlı bir dijital ansiklopedi ve yönetim platformu.
 
-## 🛠️ Gereksinimler
+## 🚀 Proje Neden Yapıldı?
+Bu proje, geleneksel peynircilik kültürünü modern dijital dünyaya taşımak, peynir severlere kapsamlı bir bilgi kaynağı sunmak ve işletmenin ürün portföyünü profesyonel bir şekilde yönetebilmesine olanak sağlamak amacıyla geliştirilmiştir. Kullanıcılara görsel bir şölen sunarken aynı zamanda teknik bilgiye kolayca erişim imkanı tanır.
 
-- **Node.js**: (v18+)
-- **PHP**: (v8.0+)
-- **MySQL**: (Veritabanı için)
-- **Composer**: (Opsiyonel, bağımlılıklar için)
+## ✨ Öne Çıkan Özellikler
+- **Sinematik Tasarım:** GSAP animasyonları ve özel tasarım sistemleri ile akıcı, premium kullanıcı deneyimi.
+- **Peynir Ansiklopedisi:** 30+ farklı peynir türü (Ezine'den Roquefort'a) hakkında tarihçe, tadım notları ve eşleşme önerileri.
+- **Admin Paneli:** Ürünlerin, kullanıcıların ve destek taleplerinin kolayca yönetilebildiği gelişmiş yönetim arayüzü.
+- **Etkileşimli Kartlar:** Dinamik shuffler, canlı veri akışı ve interaktif planlayıcılar.
+- **Responsive Yapı:** Mobil, tablet ve masaüstü cihazlar için tam uyumlu tasarım.
 
-## 🚀 Hızlı Başlangıç
+## 🛠️ Kullanılan Teknolojiler
+- **Frontend:** React 19, Tailwind CSS, GSAP (ScrollTrigger), Lucide React.
+- **Backend:** PHP (PDO ile güvenli veritabanı iletişimi).
+- **Veritabanı:** MySQL.
+- **Araçlar:** Vite, PostCSS.
 
-### 1. Veritabanı Kurulumu
+## 📦 Kurulum ve Çalıştırma
 
-1. MySQL sunucunuzu başlatın.
-2. `install_db.sql` dosyasını kullanarak `halil_peynircilik_wiki` veritabanını oluşturun ve tabloları içe aktarın:
-   ```bash
-   mysql -u [kullanıcı_adı] -p < install_db.sql
-   ```
-   *(Eğer `admin/admin123` dışında bir kullanıcı kullanacaksanız `api/db.php` dosyasını güncelleyin.)*
-
-### 2. Backend (PHP) Sunucusunu Başlatma
-
-API'nin çalışması için PHP geliştirme sunucusunu başlatmanız gerekir:
+### 1. Dosyaları Hazırlayın
+Projeyi indirin ve bağımlılıkları yükleyin:
 ```bash
-# Proje kök dizinindeyken
-php -S localhost:8000 -t api/
+npm install
 ```
 
-### 3. Frontend (React + Vite) Başlatma
+### 2. Veritabanı Kurulumu
+- `install_db.sql` dosyasını MySQL veritabanınızda içe aktarın.
+- `api/db.php.example` dosyasını `api/db.php` olarak adlandırın ve kendi veritabanı bilgilerinizle güncelleyin.
 
-Bağımlılıkları yükleyin ve geliştirme sunucusunu çalıştırın:
+### 3. Uygulamayı Başlatın
+Geliştirme sunucusunu çalıştırmak için:
 ```bash
-# Proje kök dizinindeyken
-npm install
 npm run dev
 ```
 
-## 🔐 Yönetici Bilgileri
+---
 
-Varsayılan admin hesabı:
-- **E-posta:** `admin@halilpeynircilik.com`
-- **Şifre:** `admin123`
-
-## 📁 Proje Yapısı
-
-- `src/`: React bileşenleri ve sayfaları.
-- `api/`: PHP backend dosyaları.
-- `install_db.sql`: Veritabanı şeması ve başlangıç verileri.
+*Bu proje Halil Peynircilik için özel olarak tasarlanmış bir dijital enstrümandır.*
